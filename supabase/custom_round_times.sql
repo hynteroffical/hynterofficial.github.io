@@ -1,0 +1,1 @@
+alter table hynter_private.lobbies drop constraint lobbies_duration_min_check, drop constraint lobbies_headstart_sec_check, add constraint lobbies_duration_min_check check (duration_min between 1 and 1440), add constraint lobbies_headstart_sec_check check (headstart_sec between 0 and 3600);
